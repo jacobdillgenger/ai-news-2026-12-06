@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **108** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **112** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:49 | 4 | [2026-12-06_2149.md](2026-12-06_2149.md) | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes |
 | 21:19 | 2 | [2026-12-06_2119.md](2026-12-06_2119.md) | Beyond AI experimentation: Banco Santa Cruz maps its agentic future |
 | 20:33 | 1 | [2026-12-06_2033.md](2026-12-06_2033.md) | Apple could build an App Store for AI agents |
 | 20:06 | 1 | [2026-12-06_2006.md](2026-12-06_2006.md) | City Manager Prompts ChatGPT “Reword This Without Sound\[ing\] Like We Broke the Law” While… |
