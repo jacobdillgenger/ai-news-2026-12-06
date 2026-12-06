@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **88** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **95** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:44 | 7 | [2026-12-06_1744.md](2026-12-06_1744.md) | YouTube stops paying subscription royalties for fully AI-made music |
 | 17:15 | 2 | [2026-12-06_1715.md](2026-12-06_1715.md) | DeepSeek may stop releasing its most powerful AI models as open weights |
 | 16:52 | 4 | [2026-12-06_1652.md](2026-12-06_1652.md) | Binance startet Millionenprogramm zum Schutz vor KI-Risiken |
 | 16:26 | 2 | [2026-12-06_1626.md](2026-12-06_1626.md) | Insider used Claude to copy Danish startup Float’s code, Bloomberg says |
