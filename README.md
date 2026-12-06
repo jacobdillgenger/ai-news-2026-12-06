@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:29 | 1 | [2026-12-06_0729.md](2026-12-06_0729.md) | AI is changing engineering’s grunt work. Could that help solve its skills shortage? |
 | 07:03 | 1 | [2026-12-06_0703.md](2026-12-06_0703.md) | As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just th… |
 | 06:06 | 1 | [2026-12-06_0606.md](2026-12-06_0606.md) | Nikolaus-Rätsel 2026: Wir haben einen Sack voll Hardware für euch! |
 | 05:27 | 1 | [2026-12-06_0527.md](2026-12-06_0527.md) | Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text |
