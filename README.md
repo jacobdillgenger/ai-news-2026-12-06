@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **45** digests · **120** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **46** digests · **122** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:51 | 2 | [2026-12-06_2251.md](2026-12-06_2251.md) | Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M va… |
 | 22:28 | 4 | [2026-12-06_2228.md](2026-12-06_2228.md) | Tyro Taps Cognizant for Three-Year Merchant Data and AI Program |
 | 22:05 | 4 | [2026-12-06_2205.md](2026-12-06_2205.md) | SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing |
 | 21:49 | 4 | [2026-12-06_2149.md](2026-12-06_2149.md) | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes |
