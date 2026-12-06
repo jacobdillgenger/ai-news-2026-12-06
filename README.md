@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **5** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **6** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:27 | 1 | [2026-12-06_0527.md](2026-12-06_0527.md) | Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text |
 | 03:05 | 3 | [2026-12-06_0305.md](2026-12-06_0305.md) | ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи |
 | 02:36 | 2 | [2026-12-06_0236.md](2026-12-06_0236.md) | Настоящий монстр автономности от Honor — Honor Power 3 получит батарею на 14 000 мА·ч |
 | 01:33 | 1 | [2026-12-06_0133.md](2026-12-06_0133.md) | Илон Маск срочно ищет ускорители Nvidia GB300 для Grok |
