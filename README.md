@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **60** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **63** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:19 | 3 | [2026-12-06_1419.md](2026-12-06_1419.md) | Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es… |
 | 13:59 | 1 | [2026-12-06_1359.md](2026-12-06_1359.md) | Bundesparteitag in Berlin: Grüne wollen KI-Debatte anführen - Staat als Großkunde |
 | 13:42 | 4 | [2026-12-06_1342.md](2026-12-06_1342.md) | Для видеокарт GeForce готовят альтернативный драйвер под Windows — он может раскрыть скры… |
 | 13:12 | 6 | [2026-12-06_1312.md](2026-12-06_1312.md) | Der KI-Riemann-Beweis ist "ein Moment enormer historischer Signifikanz", aber Menschen mü… |
