@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **38** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **44** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:56 | 6 | [2026-12-06_1156.md](2026-12-06_1156.md) | KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke |
 | 11:26 | 3 | [2026-12-06_1126.md](2026-12-06_1126.md) | В Туркменистане почти всем пользователям проводного интернета снизили скорость до 256 Кби… |
 | 11:01 | 4 | [2026-12-06_1101.md](2026-12-06_1101.md) | An OpenAI model could close a chapter in mathematics spanning more than a century if its… |
 | 10:43 | 2 | [2026-12-06_1043.md](2026-12-06_1043.md) | KI-Wandel im Bildungssystem: Warum Universitäten ihre Benotungen ändern müssen |
