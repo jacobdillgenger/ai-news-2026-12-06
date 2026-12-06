@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **59** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **60** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:59 | 1 | [2026-12-06_1359.md](2026-12-06_1359.md) | Bundesparteitag in Berlin: Grüne wollen KI-Debatte anführen - Staat als Großkunde |
 | 13:42 | 4 | [2026-12-06_1342.md](2026-12-06_1342.md) | Для видеокарт GeForce готовят альтернативный драйвер под Windows — он может раскрыть скры… |
 | 13:12 | 6 | [2026-12-06_1312.md](2026-12-06_1312.md) | Der KI-Riemann-Beweis ist "ein Moment enormer historischer Signifikanz", aber Menschen mü… |
 | 12:47 | 1 | [2026-12-06_1247.md](2026-12-06_1247.md) | Pangram's own CEO says people trust the AI detector more than they should |
