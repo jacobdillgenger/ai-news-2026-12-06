@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **21** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **26** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:40 | 5 | [2026-12-06_0940.md](2026-12-06_0940.md) | YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ му… |
 | 09:14 | 2 | [2026-12-06_0914.md](2026-12-06_0914.md) | ‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy |
 | 08:30 | 2 | [2026-12-06_0830.md](2026-12-06_0830.md) | Coach, Sparringspartner, Sekretär: Wie dieser Selbstständige mit Claude seinen Morgen und… |
 | 08:08 | 1 | [2026-12-06_0808.md](2026-12-06_0808.md) | No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026 |
