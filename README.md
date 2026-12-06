@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **17** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:30 | 2 | [2026-12-06_0830.md](2026-12-06_0830.md) | Coach, Sparringspartner, Sekretär: Wie dieser Selbstständige mit Claude seinen Morgen und… |
 | 08:08 | 1 | [2026-12-06_0808.md](2026-12-06_0808.md) | No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026 |
 | 07:47 | 1 | [2026-12-06_0747.md](2026-12-06_0747.md) | Google Maps bucht jetzt Termine für dich – so funktioniert „Ask Maps" |
 | 07:29 | 1 | [2026-12-06_0729.md](2026-12-06_0729.md) | AI is changing engineering’s grunt work. Could that help solve its skills shortage? |
