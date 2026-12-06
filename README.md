@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **21** digests · **48** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **22** digests · **49** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:47 | 1 | [2026-12-06_1247.md](2026-12-06_1247.md) | Pangram's own CEO says people trust the AI detector more than they should |
 | 12:19 | 4 | [2026-12-06_1219.md](2026-12-06_1219.md) | AI models may be building Plato's vision of one shared factual world |
 | 11:56 | 6 | [2026-12-06_1156.md](2026-12-06_1156.md) | KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke |
 | 11:26 | 3 | [2026-12-06_1126.md](2026-12-06_1126.md) | В Туркменистане почти всем пользователям проводного интернета снизили скорость до 256 Кби… |
