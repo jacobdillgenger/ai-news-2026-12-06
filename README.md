@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **75** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **80** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:03 | 5 | [2026-12-06_1603.md](2026-12-06_1603.md) | Та же Honda Accord, только от другого производителя. В Китае представлена Honda Inspire 2… |
 | 15:37 | 3 | [2026-12-06_1537.md](2026-12-06_1537.md) | Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere… |
 | 15:17 | 4 | [2026-12-06_1517.md](2026-12-06_1517.md) | Аккумулятор будущего? Новая твердотельная батарея сохранила 80% ёмкости после 5900 циклов |
 | 14:58 | 3 | [2026-12-06_1458.md](2026-12-06_1458.md) | Nora: Neuer KI-Chatbot lässt Verschwörungserzähler Alex Jones abblitzen |
