@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **104** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **105** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:06 | 1 | [2026-12-06_2006.md](2026-12-06_2006.md) | City Manager Prompts ChatGPT “Reword This Without Sound\[ing\] Like We Broke the Law” While… |
 | 19:42 | 1 | [2026-12-06_1942.md](2026-12-06_1942.md) | Вместо Ryzen Pro обычный Ryzen и цена на 800 долларов ниже. Minisforum выпустила новую ве… |
 | 19:08 | 3 | [2026-12-06_1908.md](2026-12-06_1908.md) | Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Ris… |
 | 18:45 | 2 | [2026-12-06_1845.md](2026-12-06_1845.md) | Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive |
