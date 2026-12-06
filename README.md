@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **28** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **29** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:17 | 4 | [2026-12-06_1517.md](2026-12-06_1517.md) | Аккумулятор будущего? Новая твердотельная батарея сохранила 80% ёмкости после 5900 циклов |
 | 14:58 | 3 | [2026-12-06_1458.md](2026-12-06_1458.md) | Nora: Neuer KI-Chatbot lässt Verschwörungserzähler Alex Jones abblitzen |
 | 14:42 | 2 | [2026-12-06_1442.md](2026-12-06_1442.md) | Китайские учёные создали самую точную модель гравитационного поля Земли |
 | 14:19 | 3 | [2026-12-06_1419.md](2026-12-06_1419.md) | Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es… |
