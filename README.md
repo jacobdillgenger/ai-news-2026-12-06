@@ -1,10 +1,11 @@
 # AI News · 6 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:43 | 2 | [2026-12-06_1043.md](2026-12-06_1043.md) | KI-Wandel im Bildungssystem: Warum Universitäten ihre Benotungen ändern müssen |
 | 10:25 | 2 | [2026-12-06_1025.md](2026-12-06_1025.md) | OpenAI löst offenbar ein mehr als hundert Jahre altes Rätsel der Mathematik |
 | 10:02 | 1 | [2026-12-06_1002.md](2026-12-06_1002.md) | Ai2 baut Mini-Internet für 17 Dollar und trainiert darin einen Recherche-Agenten, der im… |
 | 09:40 | 5 | [2026-12-06_0940.md](2026-12-06_0940.md) | YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ му… |
